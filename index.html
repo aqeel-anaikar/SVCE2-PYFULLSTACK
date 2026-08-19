@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="icon" type="image/x-icon" href="images.png">
+    <script>
+        function fun() {
+            document.getElementById("demo").innerHTML = "Pradeep";
+        }
+        function add(){
+            let a = Number(document.getElementById("fname").value);
+            let b = Number(document.getElementById("lname").value);
+            document.getElementById("result").innerHTML = "Result:   " + (a+b);
+        }
+    </script>
+
+</head>
+<body>
+    <p id="demo">Paragraph</p>
+    <button onclick="fun()">try now</button>
+<form>
+    <label for="fname">Num 1</label>
+    <input type="number" id="fname"><br>
+    <label for="lname">Num 2</label>
+    <input type="number" id="lname">
+</form>
+<strong>
+    <p id = result>Result </p>
+</strong>
+<button onclick="addI()">submit</button>
+</body>
+</html>
